@@ -1,0 +1,1 @@
+This wiki is made from [README.md](https://github.com/Rav8es/MMORPGBoxer/blob/main/README.md) each time it changes, so edits made here are replaced. [Download MMORPG Boxer](https://github.com/Rav8es/MMORPGBoxer/releases/latest) · [Report a problem](https://github.com/Rav8es/MMORPGBoxer/issues)

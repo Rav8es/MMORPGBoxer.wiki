@@ -1,0 +1,22 @@
+**[Home](Home)**
+
+- [Requirements](Requirements)
+- [Installation](Installation)
+- [Supported games](Supported-games)
+- [First-time setup](First-time-setup)
+- [Daily use](Daily-use)
+- [Hotkey reference](Hotkey-reference)
+- [Control panel, toolbar and tray menu](Control-panel-toolbar-and-tray-menu)
+- [Slots and launching](Slots-and-launching)
+- [Window layouts](Window-layouts)
+- [Broadcasting (how it works)](Broadcasting)
+- [Mirror mode and mouse broadcast](Mirror-mode-and-mouse-broadcast)
+- [Clickable views (Video FX)](Clickable-views)
+- [Team and Performance](Team-and-Performance)
+- [Key maps](Key-maps)
+- [Configuration reference (MMORPGBoxer.ini)](Configuration-reference)
+- [Troubleshooting](Troubleshooting)
+- [Updates and diagnostics](Updates-and-diagnostics)
+- [Rules and fair play](Rules-and-fair-play)
+
+**[Download](https://github.com/Rav8es/MMORPGBoxer/releases/latest)** · [What's new](https://github.com/Rav8es/MMORPGBoxer/blob/main/CHANGELOG.md)
