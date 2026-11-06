@@ -9,7 +9,7 @@ EverQuest's settings are in `MMORPGBoxer.ini`; each other game has its own `MMOR
 | EQPath | `C:\Users\Public\Daybreak Game Company\Installed Games\EverQuest` | The game's folder (for the other games, the folder with its launcher) |
 | EQExe | `eqgame.exe` | Game executable (`EverQuest2.exe`, `mnm.exe`, `exefile.exe`) |
 | LaunchArgs | `patchme` | Arguments for Launch All |
-| LaunchDelay | `12000` | ms between launches (after the previous client has settled) |
+| LaunchDelay | `5000` | ms from a client's window opening to starting the next one |
 | Slots | `4` | Slots in use (1–8) |
 | Monitor | `1` | Monitor number for the layout |
 | Layout | `Grid` | `Grid`, `Swap`, a preset name, or one of your `[Layout.Name]` layouts |
